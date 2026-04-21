@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>カエルファクトリー｜遺品整理・実家の片付け・終活の宅配買取</title>
+<meta name="description" content="遺品整理・実家の片付け・終活。大切なものを信頼できる届け先へ。送料・査定料・キャンセル料すべて無料。カエルファクトリーの宅配買取。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #d95c3c;
+  --primary-hover: #c44e30;
+  --primary-deep: #a33d22;
+  --primary-light: #f5ddd5;
+  --primary-mid: #e8785e;
+  --navy: #1a3a5c;
+  --navy-dark: #0f2940;
+  --brand-dark: #1a3a5c;
+  --label: #3a4f63;
+  --body-color: #4a5568;
+  --white: #ffffff;
+  --cream: #fffff9;
+  --warm-bg: #faf8f5;
+  --border: #e8e2db;
+  --border-accent: #f5ddd5;
+  --accent-orange: #ff8c00;
+  --accent-green: #5a9e2f;
+  --green-line: #06C755;
+  --shadow-ambient: rgba(26,58,92,0.06) 0px 3px 6px;
+  --shadow-standard: rgba(26,58,92,0.08) 0px 15px 35px;
+  --shadow-elevated: rgba(26,58,92,0.18) 0px 30px 45px -30px, rgba(0,0,0,0.06) 0px 18px 36px -18px;
+  --shadow-deep: rgba(26,58,92,0.18) 0px 14px 21px -14px, rgba(0,0,0,0.06) 0px 8px 17px -8px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 300;
+  font-size: 17px;
+  line-height: 1.85;
+  color: var(--body-color);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===== FADE IN ===== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== HEADER ===== */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-ambient);
+}
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo img {
+  height: 36px;
+  width: auto;
+}
+.logo-text {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--navy);
+  letter-spacing: 0.02em;
+}
+.logo-text span {
+  font-weight: 300;
+  font-size: 14px;
+  margin-left: 2px;
+}
+.header-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--green-line);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 400;
+  padding: 8px 20px;
+  border-radius: var(--radius-sm);
+  transition: background 0.2s;
+}
+.header-cta:hover {
+  background: #05b04c;
+}
+.header-cta svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+/* ===== HERO ===== */
+.hero {
+  background: linear-gradient(135deg, #1a3a5c 0%, #2a5f8f 50%, #3a7ab5 100%);
+  color: var(--white);
+  padding: 140px 24px 80px;
+  text-align: center;
+}
+.hero-inner {
+  max-width: 1060px;
+  margin: 0 auto;
+}
+.hero-tag {
+  display: inline-block;
+  font-size:15px;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 28px;
+}
+.hero h1 {
+  font-size: 38px;
+  font-weight: 300;
+  line-height: 1.5;
+  margin-bottom: 24px;
+  letter-spacing: 0.02em;
+}
+.hero h1 em {
+  font-style: normal;
+  background: linear-gradient(90deg, #ffe0b2, #ff8c00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-sub {
+  font-size: 17px;
+  line-height: 1.9;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 36px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.hero-badges {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 8px 18px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.95);
+}
+.hero-badge::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-orange);
+  flex-shrink: 0;
+}
+.hero-cta-wrap {
+  margin-bottom: 20px;
+}
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--green-line);
+  color: var(--white);
+  font-size: 17px;
+  font-weight: 400;
+  padding: 16px 40px;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  box-shadow: 0 4px 14px rgba(6,199,85,0.3);
+}
+.btn-primary:hover {
+  background: #05b04c;
+  transform: translateY(-1px);
+}
+.btn-primary svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+.hero-subtext {
+  font-size:15px;
+  color: rgba(255,255,255,0.55);
+  letter-spacing: 0.04em;
+}
+
+/* ===== SECTIONS COMMON ===== */
+.section {
+  padding: 90px 24px;
+}
+.section-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.section-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  color: var(--primary);
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.section h2 {
+  font-size: 28px;
+  font-weight: 300;
+  color: var(--navy);
+  line-height: 1.55;
+  margin-bottom: 18px;
+}
+.section h2 em {
+  font-style: normal;
+  background: linear-gradient(90deg, #ffe0b2, #ff8c00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.section-sub {
+  font-size: 17px;
+  color: var(--body-color);
+  line-height: 1.85;
+  margin-bottom: 44px;
+}
+
+/* ===== UNDERSTANDING ===== */
+.understanding {
+  background: var(--white);
+}
+.pain-list {
+  list-style: none;
+  margin: 40px 0;
+}
+.pain-list li {
+  position: relative;
+  padding: 16px 0 16px 36px;
+  border-bottom: 1px solid var(--border);
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--navy);
+}
+.pain-list li:last-child {
+  border-bottom: none;
+}
+.pain-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 22px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--primary-mid);
+}
+.understanding-closing {
+  font-size: 18px;
+  color: var(--navy);
+  font-weight: 400;
+  margin-top: 36px;
+  padding-top: 28px;
+  border-top: 2px solid var(--border-accent);
+  line-height: 1.8;
+}
+
+/* ===== PROMISES ===== */
+.promises {
+  background: var(--warm-bg);
+}
+.promise-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 44px;
+}
+.promise-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 32px;
+  box-shadow: var(--shadow-ambient);
+  transition: box-shadow 0.3s;
+}
+.promise-card:hover {
+  box-shadow: var(--shadow-deep);
+}
+.promise-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+.promise-card h3 {
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+.promise-card p {
+  font-size: 16px;
+  color: var(--body-color);
+  line-height: 1.8;
+}
+
+/* ===== STEPS ===== */
+.steps {
+  background: var(--navy);
+  color: var(--white);
+}
+.steps .section-tag {
+  color: var(--accent-orange);
+}
+.steps h2 {
+  color: var(--white);
+}
+.steps h2 em {
+  font-style: normal;
+  background: linear-gradient(90deg, #ffe0b2, #ff8c00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.steps .section-sub {
+  color: rgba(255,255,255,0.7);
+}
+.steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin-top: 44px;
+}
+.step-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+}
+.step-label {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--accent-orange);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.step-card h3 {
+  font-size: 19px;
+  font-weight: 400;
+  color: var(--white);
+  margin-bottom: 10px;
+}
+.step-card p {
+  font-size: 16px;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.8;
+}
+.step-tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.step-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.6);
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  padding: 4px 12px;
+  border-radius: var(--radius-sm);
+}
+
+/* ===== WHO WE ARE ===== */
+.who-we-are {
+  background: #f0f7f0;
+}
+.representative-card {
+  background: var(--white);
+  border: 1px solid #d4e8d4;
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  margin-top: 40px;
+  box-shadow: var(--shadow-ambient);
+}
+.representative-card blockquote {
+  font-size: 17px;
+  line-height: 2;
+  color: var(--navy);
+  margin-bottom: 20px;
+  position: relative;
+  padding-left: 20px;
+  border-left: 3px solid var(--accent-green);
+}
+.representative-card .attribution {
+  font-size: 14px;
+  color: var(--label);
+  font-weight: 400;
+  text-align: right;
+}
+.work-scene-placeholder {
+  margin-top: 28px;
+  background: #e8f0e8;
+  border: 2px dashed #b8d4b8;
+  border-radius: var(--radius-lg);
+  padding: 40px 24px;
+  text-align: center;
+  color: var(--label);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ===== TESTIMONIALS ===== */
+.testimonials {
+  background: var(--white);
+}
+.testimonial-note {
+  font-size:15px;
+  color: var(--label);
+  margin-bottom: 32px;
+  opacity: 0.7;
+}
+.testimonial-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.testimonial-card {
+  background: var(--warm-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-ambient);
+}
+.testimonial-meta {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--label);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.testimonial-meta::before {
+  content: '';
+  width: 4px;
+  height: 18px;
+  border-radius: 2px;
+  background: var(--primary-mid);
+  flex-shrink: 0;
+}
+.testimonial-card p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--navy);
+}
+
+/* ===== FAQ ===== */
+.faq {
+  background: var(--warm-bg);
+}
+.faq-list {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.faq-item {
+  border-bottom: 1px solid var(--border);
+}
+.faq-item:first-child {
+  border-top: 1px solid var(--border);
+}
+.faq-item summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 22px 0;
+  cursor: pointer;
+  list-style: none;
+  font-size: 17px;
+  font-weight: 400;
+  color: var(--navy);
+  line-height: 1.7;
+  user-select: none;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item summary::before {
+  content: 'Q';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--white);
+  font-size:15px;
+  font-weight: 500;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.faq-item summary::after {
+  content: '+';
+  margin-left: auto;
+  font-size: 20px;
+  color: var(--label);
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+.faq-item[open] summary::after {
+  content: '-';
+}
+.faq-answer {
+  padding: 0 0 22px 42px;
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--body-color);
+}
+
+/* ===== FINAL CTA ===== */
+.final-cta {
+  background: linear-gradient(135deg, #1a3a5c 0%, #0f2940 100%);
+  color: var(--white);
+  text-align: center;
+}
+.final-cta h2 {
+  color: var(--white);
+}
+.final-cta h2 em {
+  font-style: normal;
+  background: linear-gradient(90deg, #ffe0b2, #ff8c00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.final-cta .section-tag {
+  color: var(--accent-orange);
+}
+.final-cta-body {
+  font-size: 17px;
+  line-height: 1.9;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 36px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.reassurance-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: var(--radius-lg);
+  padding: 24px 32px;
+  max-width: 540px;
+  margin: 0 auto 40px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: rgba(255,255,255,0.85);
+}
+.final-cta .hero-subtext {
+  margin-top: 20px;
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+  background: var(--navy-dark);
+  color: rgba(255,255,255,0.5);
+  padding: 40px 24px;
+  text-align: center;
+  font-size:15px;
+  line-height: 1.7;
+}
+.footer-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.footer-logo {
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 8px;
+}
+.footer-logo span {
+  font-weight: 300;
+  font-size:15px;
+  margin-left: 2px;
+}
+.footer-links {
+  margin: 16px 0;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.footer-links a {
+  color: rgba(255,255,255,0.5);
+  font-size:15px;
+  transition: color 0.2s;
+}
+.footer-links a:hover {
+  color: rgba(255,255,255,0.8);
+}
+
+/* ===== FLOATING CTA ===== */
+.floating-cta {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid var(--border);
+  padding: 12px 24px;
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 -2px 12px rgba(0,0,0,0.06);
+  transform: translateY(100%);
+  transition: transform 0.4s ease;
+}
+.floating-cta.visible {
+  transform: translateY(0);
+}
+.floating-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--green-line);
+  color: var(--white);
+  font-size: 15px;
+  font-weight: 400;
+  padding: 12px 32px;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+  max-width: 400px;
+}
+.floating-btn:hover {
+  background: #05b04c;
+}
+.floating-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+/* ===== WIDE SECTION INNER (for 2-column grids) ===== */
+.section-inner--wide {
+  max-width: 1060px;
+}
+
+/* ===== HERO PHOTO (2-column layout) ===== */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  text-align: left;
+}
+.hero-grid .hero-badges {
+  justify-content: flex-start;
+}
+.hero__photo {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-elevated);
+  background: rgba(255,255,255,0.05);
+  aspect-ratio: 4/3;
+}
+.hero__photo img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+.hero__photo-fallback {
+  display: none;
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.3);
+  font-size: 14px;
+  font-weight: 300;
+}
+
+/* ===== SECTION PHOTO (light bg sections) ===== */
+.section-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.section__photo {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-standard);
+  background: #f5f0ea;
+  aspect-ratio: 4/3;
+}
+.section__photo img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+.section__photo-fallback {
+  display: none;
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, rgba(0,0,0,0.03), rgba(0,0,0,0.01));
+  align-items: center;
+  justify-content: center;
+  color: rgba(0,0,0,0.25);
+  font-size: 14px;
+  font-weight: 300;
+}
+
+/* ===== CTA PHOTO (dark bg) ===== */
+.cta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  text-align: left;
+}
+.cta__photo {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-elevated);
+  background: rgba(255,255,255,0.05);
+  aspect-ratio: 4/3;
+}
+.cta__photo img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+.cta__photo-fallback {
+  display: none;
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.3);
+  font-size: 14px;
+  font-weight: 300;
+}
+
+/* ===== WHO WE ARE PHOTO ===== */
+.who-photo {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-standard);
+  background: #e8f0e8;
+  aspect-ratio: 4/3;
+}
+.who-photo img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+.who-photo-fallback {
+  display: none;
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, rgba(0,0,0,0.03), rgba(0,0,0,0.01));
+  align-items: center;
+  justify-content: center;
+  color: rgba(0,0,0,0.25);
+  font-size: 14px;
+  font-weight: 300;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .hero h1 {
+    font-size: 34px;
+  }
+  .section h2 {
+    font-size: 26px;
+  }
+  .hero-grid {
+    gap: 32px;
+  }
+  .section-grid,
+  .cta-grid {
+    gap: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 120px 20px 60px;
+  }
+  .hero h1 {
+    font-size: 28px;
+  }
+  .hero-sub {
+    font-size: 16px;
+  }
+  .section {
+    padding: 70px 20px;
+  }
+  .section h2 {
+    font-size: 24px;
+  }
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 32px;
+  }
+  .hero-grid .hero-badges {
+    justify-content: center;
+  }
+  .section-grid,
+  .cta-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .cta-grid {
+    text-align: center;
+  }
+  .hero-badges {
+    flex-direction: column;
+    align-items: center;
+  }
+  .promise-card {
+    padding: 24px;
+  }
+  .step-card {
+    padding: 24px;
+  }
+  .representative-card {
+    padding: 28px;
+  }
+  .testimonial-card {
+    padding: 24px;
+  }
+  .btn-primary {
+    font-size: 16px;
+    padding: 14px 32px;
+    width: 100%;
+    max-width: 380px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 16px;
+  }
+  .header-inner {
+    padding: 0 16px;
+    height: 56px;
+  }
+  .logo-text {
+    font-size: 16px;
+  }
+  .logo-text span {
+    font-size: 12px;
+  }
+  .header-cta {
+    font-size: 12px;
+    padding: 6px 14px;
+  }
+  .hero {
+    padding: 100px 16px 48px;
+  }
+  .hero h1 {
+    font-size: 24px;
+  }
+  .hero-sub {
+    font-size: 15px;
+  }
+  .section {
+    padding: 56px 16px;
+  }
+  .section h2 {
+    font-size: 22px;
+  }
+  .section-sub {
+    font-size: 16px;
+  }
+  .pain-list li {
+    font-size: 16px;
+    padding: 14px 0 14px 30px;
+  }
+  .promise-card {
+    padding: 20px;
+  }
+  .promise-card h3 {
+    font-size: 17px;
+  }
+  .step-card {
+    padding: 20px;
+  }
+  .step-card h3 {
+    font-size: 17px;
+  }
+  .representative-card {
+    padding: 20px;
+  }
+  .representative-card blockquote {
+    font-size: 16px;
+    padding-left: 16px;
+  }
+  .testimonial-card {
+    padding: 20px;
+  }
+  .faq-item summary {
+    font-size: 16px;
+  }
+  .faq-answer {
+    padding-left: 42px;
+    font-size: 15px;
+  }
+  .reassurance-card {
+    padding: 20px;
+  }
+  .floating-cta {
+    padding: 10px 16px;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#" class="logo">
+      <img src="./images/logo.png" alt="ロゴ" loading="lazy" onerror="this.style.display='none';this.parentNode.innerHTML='カエル';">
+      <span class="logo-text">カエル<span>ファクトリー</span></span>
+    </a>
+    <a href="#apply" class="header-cta">
+      <svg viewBox="0 0 24 24"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.066-.022.137-.033.194-.033.195 0 .375.104.515.254l2.449 3.32V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+      LINEで相談
+    </a>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-inner fade-in">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <span class="hero-tag">カエルファクトリー ── 安心の宅配買取</span>
+        <h1>大切なものだから、<br><em>信頼できる届け先へ。</em></h1>
+        <p class="hero-sub">遺品整理・実家の片付け・終活。手放すことに迷ったら、カエルファクトリーにご相談ください。送料・査定料・キャンセル料、すべて無料です。</p>
+        <div class="hero-badges">
+          <span class="hero-badge">送料0円・全国対応</span>
+          <span class="hero-badge">一点ずつ丁寧に査定</span>
+          <span class="hero-badge">無理な営業は一切なし</span>
+        </div>
+        <div class="hero-cta-wrap">
+          <a href="#apply" class="btn-primary">
+            <svg viewBox="0 0 24 24"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.066-.022.137-.033.194-.033.195 0 .375.104.515.254l2.449 3.32V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+            まずLINEで相談する（30秒・無料）
+          </a>
+        </div>
+        <p class="hero-subtext">ご相談だけでも大丈夫です ／ しつこい営業なし ／ いつでもキャンセルOK</p>
+      </div>
+      <div class="hero__photo">
+        <img src="./images/office_06.jpg" alt="カエルファクトリーのスタッフ" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <div class="hero__photo-fallback">カエルファクトリー</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div style="background:#1B4F72;color:#fff;padding:40px 20px;">
+  <div style="max-width:700px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;text-align:center;">
+    <div>
+      <div style="font-size:36px;font-weight:800;color:#F18F01;">●●件</div>
+      <div style="font-size:14px;margin-top:8px;color:rgba(255,255,255,0.8);">月間対応実績</div>
+    </div>
+    <div>
+      <div style="font-size:36px;font-weight:800;color:#F18F01;">●●名</div>
+      <div style="font-size:14px;margin-top:8px;color:rgba(255,255,255,0.8);">就労スタッフ</div>
+    </div>
+    <div>
+      <div style="font-size:36px;font-weight:800;color:#F18F01;">●●円</div>
+      <div style="font-size:14px;margin-top:8px;color:rgba(255,255,255,0.8);">月間工賃総額</div>
+    </div>
+  </div>
+  <p style="text-align:center;font-size:12px;color:rgba(255,255,255,0.5);margin-top:16px;">※数値は準備中です</p>
+</div>
+
+<!-- ===== UNDERSTANDING ===== -->
+<section class="section understanding">
+  <div class="section-inner section-inner--wide">
+    <div class="section-grid fade-in">
+      <div class="understanding-text">
+        <span class="section-tag">STORY</span>
+        <h2>手放すことへの不安、<em>わかります。</em></h2>
+        <p class="section-sub">大切な方の思い出が詰まったもの。「ただ捨てる」のは、心が痛いですよね。</p>
+        <ul class="pain-list">
+          <li>亡くなった家族のものを、どう手放せばいいかわからない</li>
+          <li>捨てるのは忍びないけど、持ち続けるスペースもない</li>
+          <li>買取業者に頼むのは初めてで、不安がある</li>
+          <li>家に知らない人を上げるのは抵抗がある</li>
+          <li>せめて、大切に扱ってくれる先に届けたい</li>
+        </ul>
+        <p class="understanding-closing">カエルファクトリーは、そのお気持ちごと、お預かりします。</p>
+      </div>
+      <div class="section__photo">
+        <img src="./images/images (5).jpg" alt="丁寧な仕分け・整理の様子" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <div class="section__photo-fallback">仕分け・整理の様子</div>
+      </div>
+    </div>
+  </div>
+<div style="background:#f0f4f8;border-radius:8px;padding:32px;margin-top:32px;border-left:4px solid #2E86AB;">
+  <p style="font-size:15px;font-weight:700;color:#2E86AB;margin-bottom:8px;">ご家族の方へ</p>
+  <p style="font-size:16px;line-height:1.9;color:#444;">
+    「親の荷物を一緒に整理したい」「実家の片付けを手伝いたい」という方のご相談も歓迎です。<br>
+    お子さんのご連絡でも、もちろん対応いたします。
+  </p>
+</div>
+</section>
+
+<!-- ===== FIVE PROMISES ===== -->
+<section class="section promises">
+  <div class="section-inner">
+    <div class="fade-in">
+      <span class="section-tag">PROMISE</span>
+      <h2>5つの「安心」を<em>お約束します。</em></h2>
+    </div>
+    <div class="promise-cards">
+      <div class="promise-card fade-in">
+        <div class="promise-number">1</div>
+        <h3>費用は一切かかりません</h3>
+        <p>送料・査定料・キャンセル料・返送料、すべて0円。2箱以上で送料完全無料です。</p>
+      </div>
+      <div class="promise-card fade-in">
+        <div class="promise-number">2</div>
+        <h3>一点ずつ、丁寧に査定します</h3>
+        <p>届いた品物はスタッフが一つひとつ検品。雑に扱うことはありません。</p>
+      </div>
+      <div class="promise-card fade-in">
+        <div class="promise-number">3</div>
+        <h3>査定結果を詳しくご報告します</h3>
+        <p>LINEまたはメールで、査定額と内容をわかりやすくお伝えします。</p>
+      </div>
+      <div class="promise-card fade-in">
+        <div class="promise-number">4</div>
+        <h3>無理な営業は一切しません</h3>
+        <p>「やめます」のひと言で終了。しつこい連絡は絶対にしません。</p>
+      </div>
+      <div class="promise-card fade-in">
+        <div class="promise-number">5</div>
+        <h3>ご納得いただけなければ無料で返送</h3>
+        <p>査定額にご納得いただけない場合は、着払いで全品お返しします。</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:48px;">
+      <a href="#apply" class="btn-primary">まずLINEで相談する（30秒・無料）</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FIVE STEPS ===== -->
+<section class="section steps">
+  <div class="section-inner">
+    <div class="fade-in">
+      <span class="section-tag">HOW TO</span>
+      <h2>3つのステップで、<em>すべて完了します。</em></h2>
+      <p class="section-sub">難しい手続きは一切ありません。ご不明な点はLINEでいつでもご相談いただけます。</p>
+    </div>
+    <div class="steps-list">
+      <div class="step-card fade-in">
+        <div class="step-label">STEP 1</div>
+        <h3>LINEでお気軽にご相談</h3>
+        <p>LINEで友だち追加してメッセージするだけ。「まだ決めていないけど聞きたい」だけでも大丈夫です。お申し込み後、着払い伝票を2〜4営業日でお届けします。</p>
+        <div class="step-tags">
+          <span class="step-tag">約1分</span>
+          <span class="step-tag">登録無料</span>
+        </div>
+        <details style="margin-top:16px;font-size:15px;color:#3a4f63;">
+          <summary style="cursor:pointer;color:#d95c3c;">▼ 詳しい流れを見る</summary>
+          <p style="margin-top:8px;">LINE登録→お申し込みフォーム→着払い伝票がご自宅に届きます。届くまでお客様側で行うことはありません。</p>
+        </details>
+      </div>
+      <div class="step-card fade-in">
+        <div class="step-label">STEP 2</div>
+        <h3>家にある段ボールに詰めて発送</h3>
+        <p>ご自宅にある段ボール（160cmサイズまで）に品物を詰めて、お近くのコンビニか郵便局からお送りください。1回のお申し込みで3箱まで送れます。</p>
+        <div class="step-tags">
+          <span class="step-tag">梱包キット不要</span>
+          <span class="step-tag">2箱以上で送料無料</span>
+        </div>
+        <details style="margin-top:16px;font-size:15px;color:#3a4f63;">
+          <summary style="cursor:pointer;color:#d95c3c;">▼ 詳しい流れを見る</summary>
+          <p style="margin-top:8px;">記入済み伝票を箱に貼って、セブンイレブン・ファミリーマート・郵便局・ヤマト営業所のいずれかへ。集荷を待つ必要はありません。</p>
+        </details>
+      </div>
+      <div class="step-card fade-in">
+        <div class="step-label">STEP 3</div>
+        <h3>査定結果をLINEで受け取る</h3>
+        <p>届いた品物はスタッフが一点ずつ丁寧に査定。3〜5営業日で結果をLINEまたはメールでお知らせします。金額をご確認いただいてから「受け取る」か「全額寄付」かをお選びください。</p>
+        <div class="step-tags">
+          <span class="step-tag">査定: 3〜5営業日</span>
+          <span class="step-tag">納得できなければキャンセル無料</span>
+        </div>
+        <details style="margin-top:16px;font-size:15px;color:#3a4f63;">
+          <summary style="cursor:pointer;color:#d95c3c;">▼ 詳しい流れを見る</summary>
+          <p style="margin-top:8px;">査定結果は内訳とともに詳しくご報告します。ゆっくりお考えいただいて大丈夫です。途中で気が変わっても対応可能です。</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHO WE ARE ===== -->
+<section class="section who-we-are">
+  <div class="section-inner">
+    <div class="fade-in">
+      <span class="section-tag">ABOUT US</span>
+      <h2>あなたの大切なものを<em>受け取る人たち</em>を紹介します。</h2>
+    </div>
+    <div class="representative-card fade-in">
+      <blockquote>
+        私たちの作業所では、障がいのあるスタッフが毎日、届いた品物を一つひとつ丁寧に仕分け・検品しています。それは「支援」ではなく、プロとしての仕事です。あなたが送ってくださった大切なものが、スタッフの手で新しい持ち主のもとへ届く。その循環が、私たちの誇りです。
+      </blockquote>
+      <p class="attribution">── カエルファクトリー代表 佐藤洋行</p>
+    </div>
+    <ul class="facts-list" style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;list-style:none;padding:0;margin:24px 0;font-size:15px;color:#3a4f63;">
+      <li style="background:#f5ddd5;padding:8px 16px;border-radius:20px;">📍 神奈川県座間市の事業所が運営</li>
+      <li style="background:#f5ddd5;padding:8px 16px;border-radius:20px;">✋ 全品スタッフが手作業で査定</li>
+      <li style="background:#f5ddd5;padding:8px 16px;border-radius:20px;">🏛 厚労省認可・就労継続支援B型事業所</li>
+    </ul>
+    <div class="who-photo fade-in">
+      <img src="./images/images (7).jpg" alt="スタッフのチームワーク・作業風景" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="who-photo-fallback">作業風景の写真</div>
+    </div>
+    <div style="text-align:center;margin-top:48px;">
+      <a href="#apply" class="btn-primary">まずLINEで相談する（30秒・無料）</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section testimonials">
+  <div class="section-inner">
+    <div class="fade-in">
+      <span class="section-tag">VOICE</span>
+      <h2>ご利用いただいた方の<em>声</em></h2>
+      <p class="testimonial-note">※お客様の声はイメージです</p>
+    </div>
+    <div class="testimonial-cards">
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-stars" style="color:#ff8c00;font-size:14px;letter-spacing:2px;margin-bottom:8px;">★★★★★</div>
+        <div class="testimonial-meta">S.Kさん（64歳・東京都 / 母の遺品整理）</div>
+        <p>母が亡くなって1年以上、遺品に手をつけられずにいました。カエルファクトリーさんに相談したら、「お気持ちの整理がついてからで大丈夫ですよ」と言ってくださって。安心して段ボール2箱分を送ることができました。査定結果も丁寧に報告してくださり、全額寄付を選びました。</p>
+      </div>
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-stars" style="color:#ff8c00;font-size:14px;letter-spacing:2px;margin-bottom:8px;">★★★★★</div>
+        <div class="testimonial-meta">Y.Mさん（57歳・埼玉県 / 実家の片付け）</div>
+        <p>実家を売却することになり、父の書斎にあった本や趣味の道具を整理。買取業者に家に来てもらうのは抵抗があったので、宅配で送れるのが助かりました。コンビニから発送できるので、自分のペースで進められました。</p>
+      </div>
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-stars" style="color:#ff8c00;font-size:14px;letter-spacing:2px;margin-bottom:8px;">★★★★★</div>
+        <div class="testimonial-meta">H.Tさん（71歳・福岡県 / 終活の一環）</div>
+        <p>70歳を過ぎて、元気なうちに身の回りを整理しようと思いました。捨てるのは忍びなかったのですが、誰かの工賃になると聞いて気持ちよく手放せました。LINEの対応がとても丁寧で、機械が苦手な私でも安心でした。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section faq">
+  <div class="section-inner">
+    <div class="fade-in">
+      <span class="section-tag">FAQ</span>
+      <h2>よくある<em>ご質問</em></h2>
+      <p class="section-sub">初めてのご利用で不安な方のために、よくいただくご質問をまとめました。</p>
+    </div>
+    <div class="faq-list fade-in">
+      <details class="faq-item">
+        <summary>壊れやすいもの（食器やグラスなど）も送れますか？</summary>
+        <div class="faq-answer"><strong>はい、安心してお送りいただけます。</strong>緩衝材（新聞紙やタオルなど）で包んでいただければ大丈夫です。万が一破損した場合も、費用はかかりません。</div>
+      </details>
+      <details class="faq-item">
+        <summary>値段がつかないものが含まれていた場合はどうなりますか？</summary>
+        <div class="faq-answer">値段がつかないものは、責任を持ってリサイクル処分いたします。費用はかかりません。すべてをまとめてお送りいただいて大丈夫です。</div>
+      </details>
+      <details class="faq-item">
+        <summary>大量にある場合（3箱以上）はどうすればいいですか？</summary>
+        <div class="faq-answer">1回のお申し込みで3箱までお送りいただけます。それ以上ある場合は、複数回に分けてお申し込みください。何度でもご利用いただけます。</div>
+      </details>
+      <details class="faq-item">
+        <summary>どんなものが送れますか？</summary>
+        <div class="faq-answer">衣類、バッグ、靴、アクセサリー、本、CD・DVD、食器、雑貨、おもちゃなど幅広く対応しています。ブランド品でなくても大丈夫です。家電や液体類など一部お受けできないものもありますので、迷った場合はLINEでお気軽にご相談ください。</div>
+      </details>
+      <details class="faq-item">
+        <summary>査定にはどれくらいかかりますか？</summary>
+        <div class="faq-answer">品物が届いてから、通常3〜5営業日で査定が完了します。結果はLINEまたはメールで詳しくお知らせします。</div>
+      </details>
+      <details class="faq-item">
+        <summary>送料はかかりますか？</summary>
+        <div class="faq-answer">2箱以上のお申し込みで送料は完全無料です。1箱の場合は少額の送料をご負担いただく場合がありますが、査定料・キャンセル料は一切かかりません。</div>
+      </details>
+      <details class="faq-item">
+        <summary>査定額に納得できなかった場合、断れますか？</summary>
+        <div class="faq-answer">もちろんお断りいただけます。「やめます」と伝えるだけでOKです。返送料も0円。申し込み＝売却確定ではありませんので、安心してお試しください。</div>
+      </details>
+      <details class="faq-item">
+        <summary>個人情報は安全ですか？</summary>
+        <div class="faq-answer">はい。古物営業法に基づき本人確認をお願いしておりますが、お預かりした情報は厳重に管理しています。LINEからの申し込みの場合は、LINEフォームで完結します。</div>
+      </details>
+      <details class="faq-item">
+        <summary>コンビニからの発送は初めてなのですが、難しくないですか？</summary>
+        <div class="faq-answer">とても簡単です。届いた着払い伝票を段ボールに貼って、レジに持っていくだけ。伝票は記入済みでお届けしますので、ご自身で書く必要はありません。セブン-イレブン・ファミリーマートなど全国のコンビニでお出しいただけます。</div>
+      </details>
+      <details class="faq-item">
+        <summary>寄付を選ぶか受け取るかは、いつ決めればいいですか？</summary>
+        <div class="faq-answer">申し込み時に決める必要はありません。査定完了後にご連絡しますので、金額を見てからゆっくりお選びください。途中で気が変わっても対応可能です。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff;padding:60px 24px;text-align:center;border-top:1px solid #eee;">
+  <div style="max-width:480px;margin:0 auto;">
+    <p style="font-size:14px;color:#888;letter-spacing:0.1em;margin-bottom:12px;">LINEが苦手な方へ</p>
+    <h3 style="font-size:24px;font-weight:700;color:#1B4F72;margin-bottom:16px;">
+      お電話でのご相談も<br>受け付けています
+    </h3>
+    <p style="font-size:16px;color:#555;line-height:1.8;margin-bottom:32px;">
+      操作が不安な方、初めての方も<br>スタッフが丁寧にご案内します。
+    </p>
+    <a href="tel:000-0000-0000" style="display:inline-flex;align-items:center;gap:12px;
+      background:#2E86AB;color:#fff;font-size:20px;font-weight:700;
+      padding:20px 48px;border-radius:8px;text-decoration:none;letter-spacing:0.05em;">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006.94 6.94l1.51-1.51a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+      </svg>
+      000-0000-0000
+    </a>
+    <p style="font-size:14px;color:#999;margin-top:16px;">受付時間：平日 10:00〜18:00（土日祝 除く）</p>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="section final-cta" id="apply">
+  <div class="section-inner section-inner--wide">
+    <div class="fade-in">
+      <div class="cta-grid">
+        <div class="cta-text">
+          <span class="section-tag">CONTACT</span>
+          <h2>迷ったら、まず<em>ご相談ください。</em></h2>
+          <p class="final-cta-body">お急ぎでなくて大丈夫です。ゆっくりお考えください。カエルファクトリーは、あなたのペースに合わせてお手伝いします。送料・査定料・キャンセル料、すべて0円。リスクはありません。</p>
+          <div class="reassurance-card">
+            ご相談だけでも大丈夫です。「まだ決めていない」「聞いてみたいだけ」という方も、お気軽にどうぞ。
+          </div>
+          <div class="hero-cta-wrap">
+            <a href="#apply" class="btn-primary">
+              <svg viewBox="0 0 24 24"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.066-.022.137-.033.194-.033.195 0 .375.104.515.254l2.449 3.32V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+              まずLINEで相談する（30秒・無料）
+            </a>
+          </div>
+          <p class="hero-subtext">ご相談は無料です ／ 登録は30秒 ／ いつでもブロックOK</p>
+        </div>
+        <div class="cta__photo">
+          <img src="./images/images (6).jpg" alt="丁寧な査定作業の様子" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="cta__photo-fallback">査定作業の様子</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-logo">カエル<span>ファクトリー</span></p>
+    <div class="footer-links">
+      <a href="#">特定商取引法に基づく表記</a>
+      <a href="#">プライバシーポリシー</a>
+      <a href="#">運営会社</a>
+    </div>
+    <p>&copy; 2026 有限会社LCファクトリー All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ===== FLOATING CTA ===== -->
+<div class="floating-cta" id="floatingCta">
+  <a href="#apply" class="floating-btn">
+    <svg viewBox="0 0 24 24" width="18" height="18"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.066-.022.137-.033.194-.033.195 0 .375.104.515.254l2.449 3.32V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+    LINEで無料相談する
+  </a>
+</div>
+
+<script>
+// Fade-in animation with IntersectionObserver
+document.addEventListener('DOMContentLoaded', function() {
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, {
+    threshold: 0.1,
+    rootMargin: '0px 0px -40px 0px'
+  });
+
+  document.querySelectorAll('.fade-in').forEach(function(el) {
+    observer.observe(el);
+  });
+
+  // Floating CTA: show after scrolling past hero
+  var floatingCta = document.getElementById('floatingCta');
+  var heroSection = document.querySelector('.hero');
+
+  var floatingObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (!entry.isIntersecting) {
+        floatingCta.classList.add('visible');
+      } else {
+        floatingCta.classList.remove('visible');
+      }
+    });
+  }, {
+    threshold: 0
+  });
+
+  floatingObserver.observe(heroSection);
+});
+</script>
+
+</body>
+</html>

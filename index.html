@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>カエルファクトリー｜不用品が誰かの工賃に変わる宅配買取</title>
+<meta name="description" content="不用品を箱に詰めて送るだけ。障がいのある方の誇りある仕事につながる宅配買取サービス。送料・査定料無料。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  /* Warm Welfare Design System Colors */
+  --primary: #d95c3c;
+  --primary-hover: #c44e30;
+  --primary-deep: #a33d22;
+  --primary-light: #f5ddd5;
+  --primary-mid: #e8785e;
+  --navy: #1a3a5c;
+  --navy-dark: #0f2940;
+  --brand-dark: #1a3a5c;
+  --label: #3a4f63;
+  --body-color: #4a5568;
+  --white: #ffffff;
+  --cream: #fffff9;
+  --warm-bg: #faf8f5;
+  --border: #e8e2db;
+  --border-accent: #f5ddd5;
+  --accent-orange: #ff8c00;
+  --accent-green: #5a9e2f;
+  --accent-green-light: #eaf5df;
+  --success: #5a9e2f;
+  --success-text: #3d7a1a;
+  --green-line: #06C755;
+
+  /* Shadows - Warm navy-tinted */
+  --shadow-ambient: rgba(26,58,92,0.06) 0px 3px 6px;
+  --shadow-standard: rgba(26,58,92,0.08) 0px 15px 35px;
+  --shadow-elevated: rgba(26,58,92,0.18) 0px 30px 45px -30px, rgba(0,0,0,0.06) 0px 18px 36px -18px;
+  --shadow-deep: rgba(26,58,92,0.18) 0px 14px 21px -14px, rgba(0,0,0,0.06) 0px 8px 17px -8px;
+
+  /* Spacing */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 300;
+  color: var(--body-color);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.4;
+  font-size: 16px;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+/* ━━━ TYPOGRAPHY ━━━ */
+h1, h2, h3 {
+  color: var(--navy);
+  font-weight: 300;
+}
+
+/* ━━━ HEADER ━━━ */
+.header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 9999;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  height: 64px;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+}
+.header__inner {
+  max-width: 1080px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+.logo__mark {
+  width: 36px; height: 36px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.logo__mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.logo__text {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--navy);
+  letter-spacing: -0.3px;
+}
+.logo__text span { color: var(--primary); }
+.header__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--green-line);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 400;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.header__cta:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* ━━━ HERO ━━━ */
+.hero {
+  position: relative;
+  padding: 140px 24px 80px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1a3a5c 0%, #2a5f8f 50%, #3a7ab5 100%);
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%; right: -20%;
+  width: 80%;
+  height: 200%;
+  background: radial-gradient(ellipse, rgba(255,140,0,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -30%; left: -10%;
+  width: 60%;
+  height: 150%;
+  background: radial-gradient(ellipse, rgba(217,92,60,0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero__inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+.hero__content { color: #fff; }
+.hero__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+.hero__tag-dot {
+  width: 6px; height: 6px;
+  background: var(--accent-orange);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+.hero__headline {
+  font-size: 48px;
+  font-weight: 300;
+  line-height: 1.15;
+  letter-spacing: -0.96px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+.hero__headline em {
+  font-style: normal;
+  position: relative;
+  background: linear-gradient(90deg, #ffe0b2, #ff8c00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero__headline-last {
+  font-size: 0.7em;
+  display: block;
+  margin-top: 8px;
+  color: rgba(255,255,255,0.8);
+  -webkit-text-fill-color: rgba(255,255,255,0.8);
+}
+.hero__sub {
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.75);
+  margin-bottom: 4px;
+}
+.hero__sub strong {
+  color: #fff;
+  font-weight: 400;
+}
+.hero__cta-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 32px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 400;
+  padding: 12px 24px;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: all 0.2s;
+  cursor: pointer;
+  border: none;
+}
+.btn--purple {
+  background: var(--white);
+  color: var(--primary);
+}
+.btn--purple:hover {
+  background: #fef8f5;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-elevated);
+}
+.btn--green {
+  background: var(--green-line);
+  color: #fff;
+}
+.btn--green:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+.hero__badges {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+.hero__badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.7);
+}
+.badge-icon {
+  width: 18px; height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.badge-icon svg {
+  width: 14px; height: 14px;
+  fill: var(--primary-light);
+}
+.hero__photo {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-elevated);
+  background: rgba(255,255,255,0.05);
+  aspect-ratio: 4/3;
+}
+.hero__photo img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+.hero__photo-fallback {
+  display: none;
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.3);
+  font-size: 14px;
+  font-weight: 300;
+}
+
+/* ━━━ TRUST BAR ━━━ */
+.trust-bar {
+  background: var(--navy);
+  padding: 16px 24px;
+}
+.trust-bar__inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 0;
+}
+.trust-bar__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255,255,255,0.85);
+  font-size: 13px;
+  font-weight: 300;
+  padding: 4px 20px;
+  border-right: 1px solid rgba(255,255,255,0.15);
+  white-space: nowrap;
+}
+.trust-bar__item:last-child { border-right: none; }
+.trust-bar__icon {
+  width: 28px; height: 28px;
+  background: rgba(26,58,92,0.25);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.trust-bar__icon svg {
+  width: 14px; height: 14px;
+  fill: var(--purple-light);
+}
+
+/* ━━━ SECTION COMMON ━━━ */
+.section {
+  padding: 80px 24px;
+}
+.section__inner {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+.section__tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--primary);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  padding: 4px 10px;
+  background: rgba(217,92,60,0.06);
+  border-radius: var(--radius-sm);
+}
+.section__title {
+  font-size: 32px;
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: -0.64px;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+.section__title em {
+  font-style: normal;
+  color: var(--primary);
+}
+.section__sub {
+  font-size: 16px;
+  font-weight: 300;
+  color: var(--body-color);
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+/* ━━━ EMPATHY ━━━ */
+.empathy .section__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.empathy__text .section__sub {
+  margin-bottom: 0;
+}
+.empathy__photo {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-standard);
+  background: #f5f0ea;
+  aspect-ratio: 4/3;
+}
+.empathy__photo img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+
+/* ━━━ ABOUT ━━━ */
+.about {
+  background: var(--warm-bg);
+}
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 40px;
+}
+.about__card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-ambient);
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+.about__card:hover {
+  box-shadow: var(--shadow-elevated);
+  transform: translateY(-2px);
+}
+.about__card-photo {
+  height: 220px;
+  background: #f5f0ea;
+  overflow: hidden;
+}
+.about__card-photo img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+.about__card-body {
+  padding: 24px;
+}
+.about__card-title {
+  font-size: 18px;
+  font-weight: 300;
+  color: var(--navy);
+  letter-spacing: -0.22px;
+  margin-bottom: 8px;
+}
+.about__card-desc {
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--body-color);
+  line-height: 1.7;
+}
+
+/* ━━━ 3 STEPS ━━━ */
+.steps__row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-top: 48px;
+}
+.step {
+  text-align: center;
+  position: relative;
+}
+.step__num {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--primary);
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+.step__icon {
+  width: 64px; height: 64px;
+  margin: 0 auto 20px;
+  background: rgba(217,92,60,0.06);
+  border: 1px solid rgba(217,92,60,0.12);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.step__icon svg {
+  width: 28px; height: 28px;
+  fill: var(--primary);
+}
+.step__title {
+  font-size: 18px;
+  font-weight: 300;
+  color: var(--navy);
+  letter-spacing: -0.22px;
+  margin-bottom: 8px;
+}
+.step__desc {
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--body-color);
+  line-height: 1.7;
+  max-width: 280px;
+  margin: 0 auto;
+}
+.steps__cta {
+  text-align: center;
+  margin-top: 48px;
+}
+
+/* ━━━ ITEMS ━━━ */
+.items-sec {
+  background: var(--warm-bg);
+}
+.items__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.item-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px 16px;
+  text-align: center;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.item-card:hover {
+  box-shadow: var(--shadow-ambient);
+  transform: translateY(-2px);
+}
+.item-card__icon {
+  width: 40px; height: 40px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.item-card__icon svg {
+  width: 28px; height: 28px;
+  fill: var(--primary);
+}
+.item-card__name {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--navy);
+}
+
+/* ━━━ VOICES ━━━ */
+.voices__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.voice {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  box-shadow: var(--shadow-ambient);
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+.voice:hover {
+  box-shadow: var(--shadow-elevated);
+  transform: translateY(-2px);
+}
+.voice__stars {
+  color: #f5a623;
+  font-size: 14px;
+  margin-bottom: 12px;
+  letter-spacing: 2px;
+}
+.voice__text {
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--label);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+.voice__author {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--body-color);
+}
+
+/* ━━━ FAQ ━━━ */
+.faq {
+  background: var(--warm-bg);
+}
+.faq__list {
+  max-width: 720px;
+  margin: 0 auto;
+}
+.faq__item {
+  border-bottom: 1px solid var(--border);
+}
+.faq__item:first-child {
+  border-top: 1px solid var(--border);
+}
+.faq__item details summary {
+  display: flex;
+  align-items: center;
+  padding: 20px 0;
+  font-size: 15px;
+  font-weight: 300;
+  color: var(--navy);
+  cursor: pointer;
+  list-style: none;
+  gap: 12px;
+  transition: color 0.2s;
+}
+.faq__item details summary::-webkit-details-marker { display: none; }
+.faq__item details summary:hover { color: var(--primary); }
+.faq__q {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px; height: 28px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 400;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+.faq__arrow {
+  margin-left: auto;
+  transition: transform 0.3s;
+  flex-shrink: 0;
+}
+.faq__arrow svg {
+  width: 20px; height: 20px;
+  fill: var(--body-color);
+}
+.faq__item details[open] .faq__arrow {
+  transform: rotate(180deg);
+}
+.faq__answer {
+  padding: 0 0 20px 40px;
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--body-color);
+  line-height: 1.8;
+}
+
+/* ━━━ FINAL CTA ━━━ */
+.cta-final {
+  position: relative;
+  padding: 80px 24px;
+  background: linear-gradient(135deg, #1a3a5c 0%, #2a5f8f 100%);
+  overflow: hidden;
+}
+.cta-final::before {
+  content: '';
+  position: absolute;
+  top: 0; right: 0;
+  width: 50%;
+  height: 100%;
+  background: radial-gradient(ellipse at top right, rgba(255,140,0,0.1), transparent 60%);
+  pointer-events: none;
+}
+.cta-final__inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+.cta-final__photo {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-deep);
+  aspect-ratio: 4/3;
+  background: rgba(255,255,255,0.05);
+}
+.cta-final__photo img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+.cta-final__text { color: #fff; }
+.cta-final__tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+  color: var(--primary-light);
+  margin-bottom: 16px;
+  padding: 4px 10px;
+  background: rgba(255,224,178,0.15);
+  border-radius: var(--radius-sm);
+}
+.cta-final h2 {
+  font-size: 32px;
+  font-weight: 300;
+  line-height: 1.3;
+  letter-spacing: -0.64px;
+  color: #fff;
+  margin-bottom: 16px;
+}
+.cta-final h2 em {
+  font-style: normal;
+  background: linear-gradient(90deg, #ffe0b2, #ff8c00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.cta-final__sub {
+  font-size: 16px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+.cta-final__btns {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.btn--white {
+  background: var(--white);
+  color: var(--primary);
+}
+.btn--white:hover {
+  background: #fef8f5;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-elevated);
+}
+.btn--green-cta {
+  background: var(--green-line);
+  color: #fff;
+}
+.btn--green-cta:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+.cta-final__checks {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.cta-final__checks span {
+  font-size: 13px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.65);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.check-icon {
+  width: 18px; height: 18px;
+  background: rgba(255,200,120,0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.check-icon svg {
+  width: 10px; height: 10px;
+  fill: var(--primary-light);
+}
+
+/* ━━━ FOOTER ━━━ */
+.footer {
+  background: var(--navy-dark);
+  padding: 40px 24px;
+  text-align: center;
+}
+.footer__inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.footer__company {
+  font-size: 13px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 8px;
+}
+.footer__copy {
+  font-size: 11px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.25);
+}
+
+/* ━━━ FLOATING CTA (MOBILE) ━━━ */
+.floating-cta {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  z-index: 999;
+  background: rgba(255,255,255,0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 10px 16px;
+  border-top: 1px solid var(--border);
+}
+.floating-cta__inner {
+  display: flex;
+  gap: 8px;
+}
+.floating-cta .btn {
+  flex: 1;
+  justify-content: center;
+  font-size: 13px;
+  padding: 10px 12px;
+}
+
+/* ━━━ FADE IN ANIMATION ━━━ */
+.fade-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ━━━ RESPONSIVE ━━━ */
+@media (max-width: 1024px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+  .hero__cta-group { justify-content: center; }
+  .hero__badges { justify-content: center; }
+  .hero__photo { max-width: 480px; margin: 0 auto; }
+  .empathy .section__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .about__grid { grid-template-columns: 1fr; }
+  .cta-final__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    text-align: center;
+  }
+  .cta-final__photo { max-width: 480px; margin: 0 auto; }
+  .cta-final__btns { justify-content: center; }
+  .cta-final__checks { justify-content: center; }
+}
+
+@media (max-width: 768px) {
+  .hero { padding: 120px 20px 60px; min-height: auto; }
+  .hero__headline { font-size: 32px; letter-spacing: -0.64px; }
+  .hero__sub { font-size: 15px; }
+  .section { padding: 60px 20px; }
+  .section__title { font-size: 26px; letter-spacing: -0.26px; }
+  .section__sub { font-size: 14px; }
+  .steps__row { grid-template-columns: 1fr; gap: 40px; }
+  .items__grid { grid-template-columns: repeat(2, 1fr); }
+  .voices__grid { grid-template-columns: 1fr; }
+  .trust-bar__inner { flex-wrap: wrap; justify-content: center; }
+  .trust-bar__item {
+    font-size: 12px;
+    padding: 4px 14px;
+    border-right: none;
+  }
+  .floating-cta { display: block; }
+  .footer { padding-bottom: 80px; }
+  .header__cta span { display: none; }
+  .cta-final { padding: 60px 20px; }
+  .cta-final h2 { font-size: 26px; }
+  .cta-final__sub { font-size: 14px; }
+  .faq__item details summary { font-size: 14px; }
+  .faq__answer { padding: 0 0 16px 40px; font-size: 13px; }
+}
+
+@media (max-width: 480px) {
+  .hero__headline { font-size: 26px; }
+  .hero__cta-group { flex-direction: column; }
+  .section__title { font-size: 22px; }
+  .trust-bar__item { font-size: 11px; padding: 4px 8px; }
+  .items__grid { gap: 10px; }
+  .cta-final h2 { font-size: 22px; }
+  .cta-final__btns { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+
+<!-- ━━━ HEADER ━━━ -->
+<header class="header">
+  <div class="header__inner">
+    <a href="#" class="logo">
+      <div class="logo__mark">
+        <img src="./images/logo.png" alt="ロゴ" loading="lazy" onerror="this.style.display='none';this.parentNode.innerHTML='カエル';">
+      </div>
+      <div class="logo__text">カエル<span>ファクトリー</span></div>
+    </a>
+    <a href="#line-pending" class="header__cta">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M12 2C6.48 2 2 5.94 2 10.8c0 3.27 1.9 6.15 4.77 7.9L6 20l3.5-1.56c.8.22 1.63.36 2.5.36 5.52 0 10-3.94 10-8.8S17.52 2 12 2z"/></svg>
+      <span>LINEで相談</span>
+    </a>
+  </div>
+</header>
+
+<!-- ━━━ HERO ━━━ -->
+<section class="hero">
+  <div class="hero__inner">
+    <div class="hero__content">
+      <div class="hero__tag">
+        <div class="hero__tag-dot"></div>
+        就労継続支援B型事業所 × 宅配買取
+      </div>
+
+      <h1 class="hero__headline">
+        「いらない」が<br><em>「ありがとう」に変わる。</em><br><span class="hero__headline-last">カエルファクトリーの宅配買取。</span>
+      </h1>
+
+      <p class="hero__sub">
+        段ボール1箱に詰めて送るだけ。<br>作業所のメンバーが丁寧に査定・仕分けします。
+      </p>
+      <p class="hero__sub">
+        <strong>あなたの「手放す」が、誰かのやりがいと地域の循環をつくります。</strong>
+      </p>
+
+      <div class="hero__cta-group">
+        <a href="#apply" class="btn btn--purple">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+          まず1箱、届けてみる（無料）
+        </a>
+        <a href="#line-pending" class="btn btn--green">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M12 2C6.48 2 2 5.94 2 10.8c0 3.27 1.9 6.15 4.77 7.9L6 20l3.5-1.56c.8.22 1.63.36 2.5.36 5.52 0 10-3.94 10-8.8S17.52 2 12 2z"/></svg>
+          LINEで相談する
+        </a>
+      </div>
+
+      <div class="hero__badges">
+        <span class="hero__badge">
+          <span class="badge-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>
+          送料・査定 完全無料
+        </span>
+        <span class="hero__badge">
+          <span class="badge-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>
+          1箱から申し込める
+        </span>
+        <span class="hero__badge">
+          <span class="badge-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>
+          全国対応
+        </span>
+      </div>
+    </div>
+
+    <div class="hero__photo">
+      <img src="./images/office_06.jpg" alt="カエルファクトリーのスタッフ" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="hero__photo-fallback">カエルファクトリー</div>
+    </div>
+  </div>
+</section>
+
+<div style="background:#1B4F72;color:#fff;padding:40px 20px;">
+  <div style="max-width:700px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;text-align:center;">
+    <div>
+      <div style="font-size:36px;font-weight:800;color:#F18F01;">●●件</div>
+      <div style="font-size:14px;margin-top:8px;color:rgba(255,255,255,0.8);">月間対応実績</div>
+    </div>
+    <div>
+      <div style="font-size:36px;font-weight:800;color:#F18F01;">●●名</div>
+      <div style="font-size:14px;margin-top:8px;color:rgba(255,255,255,0.8);">就労スタッフ</div>
+    </div>
+    <div>
+      <div style="font-size:36px;font-weight:800;color:#F18F01;">●●円</div>
+      <div style="font-size:14px;margin-top:8px;color:rgba(255,255,255,0.8);">月間工賃総額</div>
+    </div>
+  </div>
+  <p style="text-align:center;font-size:12px;color:rgba(255,255,255,0.5);margin-top:16px;">※数値は準備中です</p>
+</div>
+
+<!-- ━━━ TRUST BAR ━━━ -->
+<div class="trust-bar">
+  <div class="trust-bar__inner">
+    <div class="trust-bar__item">
+      <div class="trust-bar__icon">
+        <svg viewBox="0 0 24 24"><path d="M18 18.5c-1.9 0-3.5-1.6-3.5-3.5s1.6-3.5 3.5-3.5 3.5 1.6 3.5 3.5-1.6 3.5-3.5 3.5zM6 18.5c-1.9 0-3.5-1.6-3.5-3.5S4.1 11.5 6 11.5s3.5 1.6 3.5 3.5S7.9 18.5 6 18.5zM20 8h-3l-1.7-3H8.7L7 8H4c-1.1 0-2 .9-2 2v7h2c0 2.2 1.8 4 4 4s4-1.8 4-4h0c0 2.2 1.8 4 4 4s4-1.8 4-4h2v-5l-2-4z"/></svg>
+      </div>
+      送料 0円（2箱〜）
+    </div>
+    <div class="trust-bar__item">
+      <div class="trust-bar__icon">
+        <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      </div>
+      査定料 0円
+    </div>
+    <div class="trust-bar__item">
+      <div class="trust-bar__icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+      </div>
+      キャンセル無料
+    </div>
+    <div class="trust-bar__item">
+      <div class="trust-bar__icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+      </div>
+      全国対応
+    </div>
+  </div>
+</div>
+
+<!-- ━━━ 共感セクション ━━━ -->
+<section class="section empathy fade-in">
+  <div class="section__inner">
+    <div class="empathy__text">
+      <div class="section__tag">STORY</div>
+      <h2 class="section__title">捨てるのはもったいない。<br>でも、<em>売りに行く時間がない。</em></h2>
+      <p class="section__sub">
+        引っ越し、遺品整理、子どもの成長......<br>
+        「まだ使えるのに」と思いながら、クローゼットの奥に眠らせていませんか？<br><br>
+        フリマアプリは面倒。リサイクルショップに持ち込む時間もない。<br>
+        そんなあなたのために、カエルファクトリーの宅配買取はあります。
+      </p>
+    </div>
+    <div class="empathy__photo">
+      <img src="./images/images (5).jpg" alt="整理のイメージ" loading="lazy" onerror="this.style.display='none';">
+    </div>
+  </div>
+</section>
+
+<section style="background:#f0f4f8;padding:48px 20px;">
+  <div style="max-width:800px;margin:0 auto;">
+    <p style="text-align:center;font-size:13px;color:#2E86AB;font-weight:600;letter-spacing:0.12em;margin-bottom:24px;text-transform:uppercase;">Your Situation</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
+      <div style="background:#fff;border-radius:10px;padding:24px;border-top:4px solid #2E86AB;">
+        <p style="font-size:28px;margin-bottom:12px;line-height:1;">&#128246;</p>
+        <p style="font-weight:700;font-size:16px;color:#1B4F72;margin-bottom:8px;">引越し・大掃除</p>
+        <p style="font-size:13px;color:#666;line-height:1.7;">新居に持っていけないモノをまとめて1箱で発送できます。</p>
+      </div>
+      <div style="background:#fff;border-radius:10px;padding:24px;border-top:4px solid #F18F01;">
+        <p style="font-size:28px;margin-bottom:12px;line-height:1;">&#129402;</p>
+        <p style="font-weight:700;font-size:16px;color:#1B4F72;margin-bottom:8px;">遺品整理・実家の荷物</p>
+        <p style="font-size:13px;color:#666;line-height:1.7;">大切な方の遺品を、丁寧に引き受けます。</p>
+      </div>
+      <div style="background:#fff;border-radius:10px;padding:24px;border-top:4px solid #2E86AB;">
+        <p style="font-size:28px;margin-bottom:12px;line-height:1;">&#127807;</p>
+        <p style="font-weight:700;font-size:16px;color:#1B4F72;margin-bottom:8px;">断捨離・ミニマル化</p>
+        <p style="font-size:13px;color:#666;line-height:1.7;">「捨てるのはもったいない」その気持ちのまま、手放せます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ━━━ USP（差別化ポイント） ━━━ -->
+<section class="section usp fade-in" style="background:#faf8f5;">
+  <div class="section__inner">
+    <div class="section__tag">WHY US</div>
+    <h2 class="section__title">「梱包キットが届くまで待つ」<br><em>その時間、もう要りません。</em></h2>
+    <p class="section__sub">一般的な宅配買取は、専用キットの到着まで2〜5日。届く頃には「片付けたい気持ち」が冷めていませんか？<br>カエルファクトリーなら、<strong>家にある段ボールでそのまま発送OK。</strong></p>
+
+    <div class="comparison-table" style="max-width:720px;margin:40px auto 0;background:#fff;border:1px solid #e8e2db;border-radius:8px;overflow:hidden;">
+      <div style="display:grid;grid-template-columns:1.4fr 1fr 1fr;background:#1a3a5c;color:#fff;padding:14px 18px;font-size:13px;font-weight:500;">
+        <div></div>
+        <div style="text-align:center;">一般的な宅配買取</div>
+        <div style="text-align:center;color:#ff8c00;">カエルファクトリー</div>
+      </div>
+      <div style="display:grid;grid-template-columns:1.4fr 1fr 1fr;padding:16px 18px;border-bottom:1px solid #f5ddd5;font-size:14px;">
+        <div style="color:#3a4f63;font-weight:500;">梱包キット</div>
+        <div style="text-align:center;color:#888;">必要（2〜5日待ち）</div>
+        <div style="text-align:center;color:#1a3a5c;font-weight:500;">不要（家の段ボールでOK）</div>
+      </div>
+      <div style="display:grid;grid-template-columns:1.4fr 1fr 1fr;padding:16px 18px;border-bottom:1px solid #f5ddd5;font-size:14px;">
+        <div style="color:#3a4f63;font-weight:500;">申込〜発送</div>
+        <div style="text-align:center;color:#888;">3〜7日</div>
+        <div style="text-align:center;color:#1a3a5c;font-weight:500;">最短当日</div>
+      </div>
+      <div style="display:grid;grid-template-columns:1.4fr 1fr 1fr;padding:16px 18px;font-size:14px;">
+        <div style="color:#3a4f63;font-weight:500;">査定後の選択</div>
+        <div style="text-align:center;color:#888;">売却のみ</div>
+        <div style="text-align:center;color:#1a3a5c;font-weight:500;">受取 or 全額寄付</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ━━━ ABOUT ━━━ -->
+<section class="section about fade-in">
+  <div class="section__inner">
+    <div class="section__tag">ABOUT</div>
+    <h2 class="section__title">あなたの不用品が<em>工賃</em>に変わる仕組み</h2>
+    <p class="section__sub">カエルファクトリーは福祉×リユースで、障がいのある方の「誇りある仕事」をつくっています。</p>
+    <ul style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;list-style:none;padding:0;margin:20px 0 32px;font-size:13px;color:#3a4f63;">
+      <li style="background:#f5ddd5;padding:8px 16px;border-radius:20px;">📍 神奈川県座間市の事業所が運営</li>
+      <li style="background:#f5ddd5;padding:8px 16px;border-radius:20px;">✋ 全品スタッフが手作業で査定</li>
+      <li style="background:#f5ddd5;padding:8px 16px;border-radius:20px;">🏛 厚労省認可・就労継続支援B型事業所</li>
+    </ul>
+
+    <div class="about__grid">
+      <div class="about__card">
+        <div class="about__card-photo">
+          <img src="./images/images (6).jpg" alt="丁寧な査定作業" loading="lazy" onerror="this.style.display='none';">
+        </div>
+        <div class="about__card-body">
+          <div class="about__card-title">丁寧な査定・仕分け</div>
+          <p class="about__card-desc">届いた品物は、就労継続支援B型事業所のメンバーが一つひとつ丁寧に査定・仕分け。あなたの「いらない」が、彼らの誇りある仕事になります。</p>
+        </div>
+      </div>
+      <div class="about__card">
+        <div class="about__card-photo">
+          <img src="./images/images (7).jpg" alt="チームワーク" loading="lazy" onerror="this.style.display='none';">
+        </div>
+        <div class="about__card-body">
+          <div class="about__card-title">売上が工賃に</div>
+          <p class="about__card-desc">リユースの売上は、メンバーの工賃として還元されます。あなたの不用品が、障がいのある方の収入と自立を支える力になります。</p>
+        </div>
+      </div>
+    </div>
+    <div style="background:linear-gradient(135deg,#1B4F72,#2E86AB);color:#fff;border-radius:12px;padding:32px;margin-top:48px;display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap;">
+      <div style="flex-shrink:0;width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,0.15);display:flex;align-items:center;justify-content:center;font-size:36px;">&#128100;</div>
+      <div style="flex:1;min-width:200px;">
+        <p style="font-size:13px;color:rgba(255,255,255,0.7);margin-bottom:4px;">カエルファクトリー 代表</p>
+        <p style="font-size:16px;font-weight:700;margin-bottom:14px;">佐藤 洋行</p>
+        <p style="font-size:15px;line-height:1.9;color:rgba(255,255,255,0.92);">「片付けながら誰かの役に立てる。そんな仕組みを作りたかった。あなたの不用品を、ここで働くみんなの誇りに変えさせてください。」</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a href="#apply" class="btn btn--purple">この仕組みに参加してみる（無料）</a>
+    </div>
+  </div>
+</section>
+
+<!-- ━━━ 3ステップ ━━━ -->
+<section class="section steps fade-in">
+  <div class="section__inner">
+    <div class="section__tag">HOW TO</div>
+    <h2 class="section__title">3ステップで<em>カンタン</em></h2>
+    <p class="section__sub">申し込みから完了まで最短3日。面倒な手続きは一切ありません。</p>
+
+    <div class="steps__row">
+      <div class="step">
+        <div class="step__num">STEP<br>1</div>
+        <div class="step__icon">
+          <svg viewBox="0 0 24 24"><path d="M20 2H4c-1 0-2 .9-2 2v3.01c0 .72.43 1.34 1 1.69V20c0 1.1 1.1 2 2 2h14c.9 0 2-.9 2-2V8.7c.57-.35 1-.97 1-1.69V4c0-1.1-1-2-2-2zm-5 12H9v-2h6v2zm5-7H4V4h16v3z"/></svg>
+        </div>
+        <div class="step__title">箱に詰める</div>
+        <div class="step__desc">家にある段ボールでOK。梱包キット不要。衣類・雑貨・小物など何でも詰めてください。</div>
+      </div>
+      <div class="step">
+        <div class="step__num">STEP<br>2</div>
+        <div class="step__icon">
+          <svg viewBox="0 0 24 24"><path d="M18 18.5c-1.9 0-3.5-1.6-3.5-3.5s1.6-3.5 3.5-3.5 3.5 1.6 3.5 3.5-1.6 3.5-3.5 3.5zM6 18.5c-1.9 0-3.5-1.6-3.5-3.5S4.1 11.5 6 11.5s3.5 1.6 3.5 3.5S7.9 18.5 6 18.5zM20 8h-3l-1.7-3H8.7L7 8H4c-1.1 0-2 .9-2 2v7h2c0 2.2 1.8 4 4 4s4-1.8 4-4h0c0 2.2 1.8 4 4 4s4-1.8 4-4h2v-5l-2-4z"/></svg>
+        </div>
+        <div class="step__title">コンビニ・郵便局から発送</div>
+        <div class="step__desc">お好きなタイミングでOK。集荷サービスも利用可能。送料は2箱以上で完全無料。</div>
+      </div>
+      <div class="step">
+        <div class="step__num">STEP<br>3</div>
+        <div class="step__icon">
+          <svg viewBox="0 0 24 24"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/></svg>
+        </div>
+        <div class="step__title">査定・入金 or 寄付</div>
+        <div class="step__desc">査定額はLINEでご連絡。銀行振込 or 全額を工賃への「お気持ち寄付」として選べます。</div>
+      </div>
+    </div>
+
+    <div class="steps__cta">
+      <a href="#apply" class="btn btn--purple">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V8l8 5 8-5v10zm-8-7L4 6h16l-8 5z"/></svg>
+        まず1箱、届けてみる（無料）
+      </a>
+    </div>
+  </div>
+</section>
+
+<section style="background:#f8f9fa;padding:60px 20px;">
+  <div style="max-width:560px;margin:0 auto;">
+    <div style="text-align:center;margin-bottom:40px;">
+      <span style="font-size:11px;letter-spacing:0.15em;color:#2E86AB;font-weight:600;text-transform:uppercase;">LINE FLOW</span>
+      <h3 style="font-size:22px;font-weight:700;margin-top:8px;color:#1B4F72;">LINEで申し込むと、こうなります</h3>
+      <p style="font-size:14px;color:#777;margin-top:8px;">難しい操作は一切ありません</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:0;">
+      <div style="display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;display:flex;flex-direction:column;align-items:center;">
+          <div style="width:44px;height:44px;border-radius:50%;background:#06C755;display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:700;line-height:1.2;text-align:center;">LINE</div>
+          <div style="width:2px;height:48px;background:#e0e0e0;margin-top:4px;"></div>
+        </div>
+        <div style="padding-bottom:32px;">
+          <p style="font-size:13px;color:#888;margin-bottom:4px;">今すぐ</p>
+          <p style="font-weight:700;font-size:16px;color:#333;">友だち追加してメッセージを送る</p>
+          <p style="font-size:14px;color:#666;margin-top:4px;line-height:1.7;">「申し込みたい」と送るだけ。スタッフが返信します。</p>
+        </div>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;display:flex;flex-direction:column;align-items:center;">
+          <div style="width:44px;height:44px;border-radius:50%;background:#2E86AB;display:flex;align-items:center;justify-content:center;color:#fff;font-size:10px;font-weight:700;line-height:1.2;text-align:center;">2〜4日</div>
+          <div style="width:2px;height:48px;background:#e0e0e0;margin-top:4px;"></div>
+        </div>
+        <div style="padding-bottom:32px;">
+          <p style="font-size:13px;color:#888;margin-bottom:4px;">2〜4営業日後</p>
+          <p style="font-weight:700;font-size:16px;color:#333;">着払い伝票が届く</p>
+          <p style="font-size:14px;color:#666;margin-top:4px;line-height:1.7;">郵送で届いた伝票を段ボールに貼るだけ。梱包キット不要。</p>
+        </div>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;display:flex;flex-direction:column;align-items:center;">
+          <div style="width:44px;height:44px;border-radius:50%;background:#2E86AB;display:flex;align-items:center;justify-content:center;color:#fff;font-size:10px;font-weight:700;line-height:1.2;text-align:center;">発送</div>
+          <div style="width:2px;height:48px;background:#e0e0e0;margin-top:4px;"></div>
+        </div>
+        <div style="padding-bottom:32px;">
+          <p style="font-size:13px;color:#888;margin-bottom:4px;">都合のいい日に</p>
+          <p style="font-weight:700;font-size:16px;color:#333;">コンビニ・郵便局から発送</p>
+          <p style="font-size:14px;color:#666;margin-top:4px;line-height:1.7;">送料は完全無料。持ち込むだけで完了。</p>
+        </div>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;">
+          <div style="width:44px;height:44px;border-radius:50%;background:#F18F01;display:flex;align-items:center;justify-content:center;color:#fff;font-size:10px;font-weight:700;line-height:1.2;text-align:center;">完了</div>
+        </div>
+        <div>
+          <p style="font-size:13px;color:#888;margin-bottom:4px;">到着後5〜10営業日</p>
+          <p style="font-weight:700;font-size:16px;color:#333;">査定結果をLINEで受け取る</p>
+          <p style="font-size:14px;color:#666;margin-top:4px;line-height:1.7;">受取 or 全額寄付を選択。入金または寄付証明をお送りします。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ━━━ 買取品目 ━━━ -->
+<section class="section items-sec fade-in">
+  <div class="section__inner">
+    <div class="section__tag">ITEMS</div>
+    <h2 class="section__title">こんなものが<em>買取対象</em></h2>
+    <p class="section__sub">ブランド品から日用品まで。迷ったらまずご相談ください。</p>
+
+    <div class="items__grid">
+      <div class="item-card">
+        <div class="item-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M18 6v2H6V6h12m4-2H2v6h1v10h18V10h1V4zm-1 14H3V10h18v8z"/></svg>
+        </div>
+        <div class="item-card__name">バッグ・財布</div>
+      </div>
+      <div class="item-card">
+        <div class="item-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+        </div>
+        <div class="item-card__name">時計・アクセサリー</div>
+      </div>
+      <div class="item-card">
+        <div class="item-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M15.5 1h-8C6.12 1 5 2.12 5 3.5v17C5 21.88 6.12 23 7.5 23h8c1.38 0 2.5-1.12 2.5-2.5v-17C18 2.12 16.88 1 15.5 1zm-4 21c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm4.5-4H7V4h9v14z"/></svg>
+        </div>
+        <div class="item-card__name">スマホ・家電</div>
+      </div>
+      <div class="item-card">
+        <div class="item-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/></svg>
+        </div>
+        <div class="item-card__name">本・CD・ゲーム</div>
+      </div>
+      <div class="item-card">
+        <div class="item-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.42l9 9c.36.36.86.58 1.41.58.55 0 1.05-.22 1.41-.59l7-7c.37-.36.59-.86.59-1.41 0-.55-.23-1.06-.59-1.42zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z"/></svg>
+        </div>
+        <div class="item-card__name">衣類・ファッション</div>
+      </div>
+      <div class="item-card">
+        <div class="item-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+        </div>
+        <div class="item-card__name">おもちゃ・ホビー</div>
+      </div>
+      <div class="item-card">
+        <div class="item-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1z"/></svg>
+        </div>
+        <div class="item-card__name">コスメ・美容品</div>
+      </div>
+      <div class="item-card">
+        <div class="item-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+        </div>
+        <div class="item-card__name">インテリア・雑貨</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ━━━ お客様の声 ━━━ -->
+<section class="section voices fade-in">
+  <div class="section__inner">
+    <div class="section__tag">VOICE</div>
+    <h2 class="section__title">お客様の<em>声</em></h2>
+    <p class="section__sub">「送るだけ」で社会貢献できると好評です</p>
+
+    <div class="voices__grid">
+      <div class="voice">
+        <div class="voice__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="voice__text">引っ越しのタイミングで試してみました。段ボール2箱分の洋服と雑貨を送ったら、思ったより査定額が高くて驚き！何より「誰かの役に立てた」という気持ちが嬉しかったです。</p>
+        <div class="voice__author">40代・女性（神奈川県）</div>
+        <div class="voice__tag" style="display:inline-block;background:#ff8c00;color:#fff;font-size:11px;padding:3px 10px;border-radius:12px;margin-top:8px;">引っ越し整理</div>
+      </div>
+      <div class="voice">
+        <div class="voice__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="voice__text">実家の遺品整理で大量の不用品が出て困っていました。カエルファクトリーさんは丁寧に対応してくれて、査定もスピーディ。福祉事業所が運営していると知ってから余計に応援したくなりました。</p>
+        <div class="voice__author">50代・女性（東京都）</div>
+        <div class="voice__tag" style="display:inline-block;background:#ff8c00;color:#fff;font-size:11px;padding:3px 10px;border-radius:12px;margin-top:8px;">遺品整理</div>
+      </div>
+      <div class="voice">
+        <div class="voice__stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+        <p class="voice__text">フリマアプリで売れ残っていた服や小物を思い切って送りました。全部まとめて査定してもらえるのが楽ちん！お金より「誰かの仕事になる」という実感が気持ちよかったです。</p>
+        <div class="voice__author">30代・女性（大阪府）</div>
+        <div class="voice__tag" style="display:inline-block;background:#ff8c00;color:#fff;font-size:11px;padding:3px 10px;border-radius:12px;margin-top:8px;">断捨離</div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a href="#apply" class="btn btn--purple">私も声を届ける（無料）</a>
+    </div>
+  </div>
+</section>
+
+<!-- ━━━ FAQ ━━━ -->
+<section class="section faq fade-in">
+  <div class="section__inner">
+    <div class="section__tag">FAQ</div>
+    <h2 class="section__title">よくある<em>ご質問</em></h2>
+    <p class="section__sub">はじめての方もご安心ください</p>
+
+    <div class="faq__list">
+      <div class="faq__item">
+        <details>
+          <summary>
+            <span class="faq__q">Q</span>
+            送料は本当に無料ですか？
+            <span class="faq__arrow"><svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg></span>
+          </summary>
+          <div class="faq__answer">
+            <strong>はい、安心してください。</strong>2箱以上のお申し込みで送料は完全無料です（1箱の場合はご負担いただく場合があります）。160cmサイズまで対応しているので、大きなものもまとめて送れます。
+          </div>
+        </details>
+      </div>
+      <div class="faq__item">
+        <details>
+          <summary>
+            <span class="faq__q">Q</span>
+            どんな物でも送れますか？
+            <span class="faq__arrow"><svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg></span>
+          </summary>
+          <div class="faq__answer">
+            衣類・バッグ・アクセサリー・小物・本・CD・ゲームなど幅広く対応しています。ただし、食品・危険物・大型家具は対象外です。詳しくはLINEでお気軽にご相談ください。
+          </div>
+        </details>
+      </div>
+      <div class="faq__item">
+        <details>
+          <summary>
+            <span class="faq__q">Q</span>
+            査定結果に納得できなかったらキャンセルできますか？
+            <span class="faq__arrow"><svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg></span>
+          </summary>
+          <div class="faq__answer">
+            はい、キャンセル料は一切かかりません。査定額にご納得いただけない場合は、無料で全品をお返しします。安心してお試しください。
+          </div>
+        </details>
+      </div>
+      <div class="faq__item">
+        <details>
+          <summary>
+            <span class="faq__q">Q</span>
+            入金まで何日かかりますか？
+            <span class="faq__arrow"><svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg></span>
+          </summary>
+          <div class="faq__answer">
+            商品が届いてから通常3〜5営業日以内に査定結果をLINEでお知らせします。振込は確認後2〜3営業日が目安です。
+          </div>
+        </details>
+      </div>
+      <div class="faq__item">
+        <details>
+          <summary>
+            <span class="faq__q">Q</span>
+            査定額を「お気持ち寄付」にできますか？
+            <span class="faq__arrow"><svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg></span>
+          </summary>
+          <div class="faq__answer">
+            はい、査定額の全額または一部を「メンバーの工賃への寄付」として選択できます。「受け取らずに贈る」という選択が、より豊かな循環をつくります。
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ━━━ FINAL CTA ━━━ -->
+<section class="cta-final fade-in" id="apply">
+  <div class="cta-final__inner">
+    <div class="cta-final__photo">
+      <img src="./images/office_06.jpg" alt="カエルファクトリー" loading="lazy" onerror="this.style.display='none';">
+    </div>
+    <div class="cta-final__text">
+      <div class="cta-final__tag">LINE で今すぐ始める</div>
+      <h2>「いらない」が<br><em>誰かの「ありがとう」</em>に変わる</h2>
+      <p class="cta-final__sub">
+        送料無料・査定料0円・今すぐ始められます。<br>あなたの1箱が、障がいのある方の誇りある仕事につながります。
+      </p>
+      <div class="cta-final__btns">
+        <a href="#apply" class="btn btn--white">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V8l8 5 8-5v10zm-8-7L4 6h16l-8 5z"/></svg>
+          今すぐ1箱、始めてみる
+        </a>
+        <a href="#line-pending" class="btn btn--green-cta">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M12 2C6.48 2 2 5.94 2 10.8c0 3.27 1.9 6.15 4.77 7.9L6 20l3.5-1.56c.8.22 1.63.36 2.5.36 5.52 0 10-3.94 10-8.8S17.52 2 12 2z"/></svg>
+          LINEで相談する
+        </a>
+      </div>
+      <div class="cta-final__checks">
+        <span>
+          <span class="check-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>
+          送料・査定料0円
+        </span>
+        <span>
+          <span class="check-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>
+          キャンセルいつでもOK
+        </span>
+        <span>
+          <span class="check-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>
+          しつこい営業なし
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ━━━ FOOTER ━━━ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <p class="footer__company">有限会社LCファクトリー｜神奈川県座間市</p>
+    <p class="footer__copy">&copy; 2026 有限会社LCファクトリー All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- ━━━ FLOATING CTA (MOBILE) ━━━ -->
+<div class="floating-cta">
+  <div class="floating-cta__inner">
+    <a href="#apply" class="btn btn--purple">まず1箱、届けてみる</a>
+    <a href="#line-pending" class="btn btn--green">LINEで相談</a>
+  </div>
+</div>
+
+<!-- ━━━ SCRIPTS ━━━ -->
+<script>
+// Fade-in on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
